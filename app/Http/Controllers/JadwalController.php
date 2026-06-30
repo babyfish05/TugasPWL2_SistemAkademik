@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Jadwal;
 use Illuminate\Http\Request;
 
 class JadwalController extends Controller
@@ -9,9 +10,14 @@ class JadwalController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function index()
+  public function index(Request $request)
     {
-        //
+        $search = $request->search;
+        $jadwal = Jadwal::with(['matakuliah', 'dosen'])
+            ->when($search, fn($q) => $q->where('hari', 'like', "%$search%")
+                ->orWhere('kelas', 'like', "%$search%"))
+            ->paginate(10);
+        return view('mahasiswa.jadwal', compact('jadwal', 'search'));
     }
 
     /**

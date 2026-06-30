@@ -1,59 +1,148 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎓 Sistem Akademik Kampus (SIAKAD)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Deskripsi Aplikasi
 
-## About Laravel
+Sistem Akademik Kampus (SIAKAD) merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel untuk membantu pengelolaan data akademik di lingkungan perguruan tinggi. Aplikasi ini menyediakan fitur pengelolaan data dosen, mahasiswa, mata kuliah, jadwal perkuliahan, dan Kartu Rencana Studi (KRS). Selain itu, aplikasi dilengkapi dengan fitur autentikasi pengguna, validasi data, serta export data ke format PDF dan Excel untuk memudahkan administrasi akademik.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Demo Aplikasi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**Link Hosting:**
 
-## Learning Laravel
+https://tubesnaurah.nfy.fyi
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Akun Demo
 
-## Laravel Sponsors
+### Admin
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Email:** admin@gmail.com
+- **Password:** 12345678
 
-### Premium Partners
+### Mahasiswa
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- **Email:** mahasiswa@gmail.com
+- **Password:** 12345678
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+# Teknologi yang Digunakan
 
-## Code of Conduct
+- Laravel
+- PHP
+- MySQL
+- Bootstrap 5
+- Laravel Breeze
+- Laravel Excel
+- DomPDF
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+# Fungsi Masing-Masing Halaman
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 1. Login
 
-## License
+Halaman Login digunakan sebagai proses autentikasi pengguna sebelum dapat mengakses sistem. Pengguna harus memasukkan email dan password yang valid sesuai dengan hak akses yang dimiliki.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## 2. Dashboard
+
+Dashboard merupakan halaman utama setelah pengguna berhasil login. Halaman ini menampilkan menu navigasi dan ringkasan informasi yang memudahkan pengguna dalam mengakses seluruh fitur Sistem Akademik.
+
+---
+
+## 3. Data Mahasiswa
+
+Halaman Data Mahasiswa digunakan untuk mengelola informasi mahasiswa. Administrator dapat menambahkan, melihat, mengubah, menghapus, dan mencari data mahasiswa yang tersimpan di dalam sistem.
+
+---
+
+## 4. Data Dosen
+
+Halaman Data Dosen digunakan untuk mengelola informasi dosen. Administrator dapat menambah, mengubah, menghapus, dan melihat seluruh data dosen.
+
+---
+
+## 5. Data Mata Kuliah
+
+Halaman Mata Kuliah digunakan untuk mengelola data mata kuliah yang tersedia. Informasi yang dikelola meliputi kode mata kuliah, nama mata kuliah, dan jumlah SKS.
+
+---
+
+## 6. Jadwal Kuliah
+
+Halaman Jadwal Kuliah digunakan untuk mengatur jadwal perkuliahan berdasarkan mata kuliah, dosen pengampu, kelas, hari, dan jam perkuliahan sehingga proses penyusunan jadwal menjadi lebih terstruktur.
+
+---
+
+## 7. Kartu Rencana Studi (KRS)
+
+Halaman KRS digunakan untuk mengelola pengambilan mata kuliah oleh mahasiswa. Administrator dapat menambah, mengubah, menghapus, melihat data KRS, serta melakukan export data ke format PDF dan Excel.
+
+---
+
+## 8. Profil
+
+Halaman Profil digunakan untuk mengelola informasi akun pengguna. Pengguna dapat memperbarui nama, alamat email, serta mengganti password akun.
+
+---
+
+# Cara Menjalankan Project
+
+Clone repository.
+
+```bash
+git clone <repository-url>
+```
+
+Masuk ke folder project.
+
+```bash
+cd sistem-akademik
+```
+
+Install dependency.
+
+```bash
+composer install
+```
+
+Salin file environment.
+
+```bash
+cp .env.example .env
+```
+
+Generate application key.
+
+```bash
+php artisan key:generate
+```
+
+Sesuaikan konfigurasi database pada file `.env`, kemudian jalankan perintah berikut.
+
+```bash
+php artisan migrate --seed
+php artisan serve
+```
+
+Aplikasi dapat diakses melalui browser pada alamat:
+
+```
+http://127.0.0.1:8000
+```
+
+atau melalui hosting:
+
+```
+https://tubesnaurah.nfy.fyi
+```
+
+---
+
+# Pengembang
+
+Project ini dibuat sebagai Tugas Besar Mata Kuliah Pemrograman Web menggunakan framework Laravel.
